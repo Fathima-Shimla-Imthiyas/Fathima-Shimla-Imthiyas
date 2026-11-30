@@ -111,8 +111,8 @@ I'm passionate about technology, software development, and creating practical so
     <img alt="GitHub Contribution Snake"
       src="https://raw.githubusercontent.com/Fathima-Shimla-Imthiyas/Fathima-Shimla-Imthiyas/output/github-contribution-grid-snake.svg" />
   </picture>
-</p>
 
+  <h4 align="Center"> https://fathima-shimla-imthiyas.github.io </h4>
 
 ---
 
