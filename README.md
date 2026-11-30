@@ -103,7 +103,7 @@ I'm passionate about technology, software development, and creating practical so
 ### 🐍 My Contribution Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/Fathima-Shimla-Imthiyas/Fathima-Shimla-Imthiyas/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 
