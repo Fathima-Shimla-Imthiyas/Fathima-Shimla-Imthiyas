@@ -99,6 +99,14 @@ I'm passionate about technology, software development, and creating practical so
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=omni&hide_border=true" />
 </p>
 
+
+### 🐍 My Contribution Journey
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
+
+
 ---
 
 <p align="center">
